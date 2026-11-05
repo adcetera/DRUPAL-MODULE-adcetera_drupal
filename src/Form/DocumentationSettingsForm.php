@@ -131,9 +131,9 @@ class DocumentationSettingsForm extends FormBase {
       '#markup' => '<br /><br /><hr /><p>' . $this->t('Upload a new documentation package.') . '</p>',
     ];
 
-    $validators = array(
-      'file_validate_extensions' => array('zip'),
-    );
+    $validators = [
+      'FileExtension' => ['extensions' => 'zip'],
+    ];
 
     $form['doc']['zip_file'] = array(
       '#type' => 'managed_file',
@@ -162,9 +162,9 @@ class DocumentationSettingsForm extends FormBase {
       '#markup' => '<p>' . $this->t('Upload a new style guide file.') . '</p>',
     ];
 
-    $validatorsHtml = array(
-      'file_validate_extensions' => array('html'),
-    );
+    $validatorsHtml = [
+      'FileExtension' => ['extensions' => 'html'],
+    ];
 
     $styleGuideFileId = $this->config->get('styleguide');
 
