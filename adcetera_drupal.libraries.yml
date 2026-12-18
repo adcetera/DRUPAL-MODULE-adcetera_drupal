@@ -1,12 +1,3 @@
-base:
-  version: VERSION
-  js:
-    js/script.js: {}
-  dependencies:
-    - core/drupal
-    - core/drupalSettings
-    - core/jquery
-    - core/once
 ie:
   version: VERSION
   header: TRUE

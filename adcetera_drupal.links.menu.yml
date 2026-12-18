@@ -13,8 +13,6 @@ adcetera_drupal.admin_settings_form:
   options:
     attributes:
       target: _blank
-      id:
-        - adc_site_documentation_link
 
 adcetera_drupal.style_settings_form:
   title: 'Style Guide'
@@ -25,5 +23,3 @@ adcetera_drupal.style_settings_form:
   options:
     attributes:
       target: _blank
-      id:
-        - adc_site_styleguide_link

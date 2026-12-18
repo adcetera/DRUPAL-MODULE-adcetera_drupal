@@ -26,6 +26,7 @@ adcetera_drupal.doclinks:
     _controller: '\Drupal\adcetera_drupal\Controller\DocumentationController::index'
   requirements:
     _permission: 'access administration pages'
+    _custom_access: '\Drupal\adcetera_drupal\Access\DocumentationAccess::documentation'
   options:
     _admin_route: TRUE
 
@@ -36,3 +37,4 @@ adcetera_drupal.styleguide:
     _title: 'Style Guide'
   requirements:
     _permission: 'access administration pages'
+    _custom_access: '\Drupal\adcetera_drupal\Access\DocumentationAccess::styleGuide'

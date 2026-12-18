@@ -17,21 +17,7 @@ function adcetera_drupal_theme() {
  * @param array $attachments
  */
 function adcetera_drupal_page_attachments(array &$attachments) {
-  $currentUser = \Drupal::currentUser();
   $settings = \Drupal::config('adcetera_drupal.settings');
-
-  // Check context
-  if (!$currentUser->isAnonymous()) {
-
-    $drupalSettings = [
-      'has_style_guide' => !empty($settings->get('styleguide')),
-      'has_docs' => !empty($settings->get('documentation_package')),
-    ];
-
-    // Attach the library
-    $attachments['#attached']['library'][] = 'adcetera_drupal/base';
-    $attachments['#attached']['drupalSettings']['adcetera_drupal'] = $drupalSettings;
-  }
 
   $ieWarning = $settings->get('ie_warning');
   if ($ieWarning) {

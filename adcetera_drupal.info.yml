@@ -3,3 +3,5 @@ type: module
 description: 'This module provides documentation and testing tools for Drupal websites.'
 core_version_requirement: ^10.2 || ^11
 package: Adcetera
+dependencies:
+  - drupal:file
